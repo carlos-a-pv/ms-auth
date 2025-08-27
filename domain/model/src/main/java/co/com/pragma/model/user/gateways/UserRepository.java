@@ -9,10 +9,5 @@ import java.util.List;
 public interface UserRepository {
 
     Mono<User> save(User user);
-    Flux<User> findAll();
-    Mono<User> findById(String id);
-    Mono<Void> deleteById(String id);
-    Mono<User> update(User user);
-    Mono<User> findBbyEmail(String email);
 
 }
