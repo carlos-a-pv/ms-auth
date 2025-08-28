@@ -20,7 +20,7 @@ public class UserEntity {
         @Column("name")
         private String name;
         @Column("lastname")
-        private String lastName;
+        private String lastname;
         @Column("email")
         private String email;
         @Column("phonenumber")
